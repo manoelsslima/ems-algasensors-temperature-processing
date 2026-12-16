@@ -1,4 +1,4 @@
-package br.com.vortrix.temperature.processing;
+package br.com.vortrix.temperature.processing.common;
 
 import java.time.Instant;
 import java.time.OffsetDateTime;

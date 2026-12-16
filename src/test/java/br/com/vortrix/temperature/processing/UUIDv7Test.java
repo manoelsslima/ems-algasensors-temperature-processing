@@ -1,5 +1,7 @@
 package br.com.vortrix.temperature.processing;
 
+import br.com.vortrix.temperature.processing.common.IdGenerator;
+import br.com.vortrix.temperature.processing.common.UUIDv7Utils;
 import org.assertj.core.api.Assertions;
 import org.junit.jupiter.api.Test;
 
